@@ -1,0 +1,130 @@
+name: cloud-build
+
+# Builds the universal Mesa PanVK driver (Android, arm64) in the cloud and publishes the
+# launcher zips (including Winlator Ludashi) as a pre-release.
+#
+# Same recipe as docs/RELEASE.md: pinned Mesa -> scripts/prepare-rc5-tree.sh -> scripts/build-android.sh.
+# Run it from the Actions tab ("Run workflow") or by pushing to the `cloud-build` branch.
+# A tail of every log is pushed to the `build-logs` branch so a failed run can be diagnosed.
+
+on:
+  workflow_dispatch:
+    inputs:
+      label:
+        description: "Short label for this build (shown in the release title)"
+        required: false
+        default: "baseline"
+  push:
+    branches: [cloud-build]
+
+permissions:
+  contents: write
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 240
+    env:
+      PANVK_JOBS: 4
+      ANDROID_API: "29"
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Free disk space
+        run: |
+          sudo rm -rf /usr/share/dotnet /opt/ghc /usr/local/share/boost /usr/local/lib/node_modules || true
+          df -h /
+
+      - name: Install build dependencies
+        run: |
+          mkdir -p logs
+          {
+            sudo apt-get update
+            sudo apt-get install -y --no-install-recommends \
+              ninja-build pkg-config bison flex glslang-tools python3-pip python3-mako python3-yaml \
+              python3-ply python3-packaging python3-setuptools llvm-18-dev libclang-18-dev \
+              libclang-cpp18-dev libllvmspirvlib-18-dev libclc-18-dev spirv-tools spirv-headers \
+              zlib1g-dev libexpat1-dev libelf-dev ccache cmake zip unzip curl clang-18
+            for p in libspirv-tools-dev libclc-18 lld-18 libzstd-dev libdrm-dev; do
+              sudo apt-get install -y --no-install-recommends "$p" || echo "optional package $p not available"
+            done
+            python3 -m pip install --break-system-packages --user "meson>=1.5"
+          } 2>&1 | tee logs/deps.log
+          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+
+      - name: Show tool versions
+        run: |
+          meson --version; ninja --version; python3 --version; llvm-config-18 --version || true
+          echo "NDK=$ANDROID_NDK_ROOT"; ls "$ANDROID_NDK_ROOT/toolchains/llvm/prebuilt/" || true
+
+      - name: Fetch pinned Mesa and apply the patch stack
+        run: |
+          set -eu
+          git config --global user.name "cloud-build"
+          git config --global user.email "cloud-build@users.noreply.github.com"
+          REPO="$(python3 -c "import json;print(json.load(open('sources.lock'))['mesaRepo'])")"
+          COMMIT="$(python3 -c "import json;print(json.load(open('sources.lock'))['mesaCommit'])")"
+          mkdir -p work/mesa
+          git -C work/mesa init -q
+          git -C work/mesa remote add origin "$REPO"
+          git -C work/mesa fetch --depth 1 origin "$COMMIT"
+          git -C work/mesa checkout -q --detach FETCH_HEAD
+          ./scripts/prepare-rc5-tree.sh --mesa "$PWD/work/mesa" 2>&1 | tee logs/prepare-tree.log
+
+      - name: Build the Android driver
+        run: |
+          MESA="$PWD/work/mesa" ./scripts/build-android.sh \
+            --profile g615-v11-csf --api "$ANDROID_API" --ndk "$ANDROID_NDK_ROOT" 2>&1 | tee logs/build-android.log
+
+      - name: Package launcher zips
+        run: |
+          SO=dist/android-g615-v11-csf/libvulkan_panfrost.so
+          ls -l "$SO"
+          strings -n 8 "$SO" | grep -m1 -E 'Mesa 26' || true
+          ./scripts/package-launcher-zips.sh --so "$SO" \
+            --version "v26.3.1-cloud${{ github.run_number }}" --label "CLOUD${{ github.run_number }}" \
+            --outdir dist/zips 2>&1 | tee logs/package.log
+          (cd dist && sha256sum android-g615-v11-csf/libvulkan_panfrost.so zips/*.zip > sha256.txt)
+          cat dist/sha256.txt
+          ls -l dist/zips
+
+      - name: Publish pre-release with the zips
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="cloudbuild-${{ github.run_number }}"
+          gh release create "$TAG" --prerelease --target "${{ github.sha }}" \
+            --title "Cloud build ${{ github.run_number }} (${{ inputs.label || 'push' }})" \
+            --notes "Built from ${{ github.sha }} by the cloud-build workflow. Install the zip that matches your launcher (the *-ludashi.zip one for Winlator Ludashi). SHA-256 sums are in sha256.txt." \
+            dist/zips/*.zip dist/android-g615-v11-csf/libvulkan_panfrost.so dist/sha256.txt
+
+      - name: Collect logs
+        if: always()
+        run: |
+          mkdir -p logs
+          cp build/android-bionic.log logs/ 2>/dev/null || true
+          cp build/libdrm-android.log logs/ 2>/dev/null || true
+          cp build/host-tools/meson-logs/meson-log.txt logs/host-meson-log.txt 2>/dev/null || true
+          cp build/android-bionic/meson-logs/meson-log.txt logs/android-meson-log.txt 2>/dev/null || true
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: build-logs
+          path: logs/
+          if-no-files-found: ignore
+
+      - name: Push log tails to the build-logs branch
+        if: always()
+        run: |
+          set +e
+          mkdir -p /tmp/bl
+          for f in logs/*; do [ -f "$f" ] && tail -n 400 "$f" > "/tmp/bl/$(basename "$f").tail"; done
+          echo "run=${{ github.run_id }} number=${{ github.run_number }} status=${{ job.status }} sha=${{ github.sha }}" > /tmp/bl/STATUS.txt
+          cd /tmp/bl && git init -q && git checkout -q -b build-logs && git add -A \
+            && git commit -q -m "logs for run ${{ github.run_id }}" \
+            && git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" build-logs
