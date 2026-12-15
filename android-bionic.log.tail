@@ -1,0 +1,400 @@
+[811/1169] Compiling C object src/panfrost/vulkan/libpanvk_v6.a.p/panvk_vX_sampler.c.o
+[812/1169] Compiling C object src/panfrost/vulkan/libpanvk_v6.a.p/panvk_vX_nir_lower_input_attachment_loads.c.o
+[813/1169] Compiling C object src/panfrost/vulkan/libpanvk_v6.a.p/panvk_vX_nir_lower_descriptors.c.o
+[814/1169] Compiling C object src/panfrost/vulkan/libpanvk_v6.a.p/jm_panvk_vX_cmd_buffer.c.o
+[815/1169] Compiling C object src/panfrost/vulkan/libpanvk_v6.a.p/bifrost_panvk_vX_meta_desc_copy.c.o
+[816/1169] Compiling C object src/panfrost/vulkan/libpanvk_v6.a.p/jm_panvk_vX_cmd_dispatch.c.o
+[817/1169] Compiling C object src/panfrost/vulkan/libpanvk_v6.a.p/jm_panvk_vX_cmd_event.c.o
+[818/1169] Compiling C object src/panfrost/vulkan/libpanvk_v6.a.p/jm_panvk_vX_cmd_query.c.o
+[819/1169] Compiling C object src/panfrost/vulkan/libpanvk_v6.a.p/jm_panvk_vX_cmd_precomp.c.o
+[820/1169] Compiling C object src/panfrost/vulkan/libpanvk_v6.a.p/panvk_vX_shader.c.o
+[821/1169] Compiling C object src/panfrost/vulkan/libpanvk_v6.a.p/jm_panvk_vX_event.c.o
+[822/1169] Compiling C object src/panfrost/vulkan/libpanvk_v7.a.p/meson-generated_.._.._libpan_libpan_shaders_v7.c.o
+[823/1169] Compiling C object src/panfrost/vulkan/libpanvk_v6.a.p/jm_panvk_vX_gpu_queue.c.o
+../../work/mesa/src/panfrost/vulkan/jm/panvk_vX_gpu_queue.c:185:10: warning: misleading indentation; statement is not part of the previous 'if' [-Wmisleading-indentation]
+  185 |          if (unlikely(!queue->warmed_up)) {
+      |          ^
+../../work/mesa/src/panfrost/vulkan/jm/panvk_vX_gpu_queue.c:183:7: note: previous statement is here
+  183 |       if (batch->timestamps)
+      |       ^
+1 warning generated.
+[824/1169] Compiling C object src/panfrost/vulkan/libpanvk_v6.a.p/jm_panvk_vX_cmd_draw.c.o
+[825/1169] Compiling C++ object src/panfrost/vulkan/libpanvk_v7.a.p/meson-generated_.._.._libpan_libpan_v7.cpp.o
+[826/1169] Compiling C object src/panfrost/vulkan/libpanvk_v7.a.p/panvk_vX_buffer_view.c.o
+[827/1169] Compiling C object src/panfrost/vulkan/libpanvk_v7.a.p/panvk_vX_blend.c.o
+[828/1169] Compiling C object src/panfrost/vulkan/libpanvk_v7.a.p/panvk_vX_cmd_dispatch.c.o
+[829/1169] Compiling C object src/panfrost/vulkan/libpanvk_v7.a.p/panvk_vX_cmd_desc_state.c.o
+[830/1169] Compiling C object src/panfrost/vulkan/libpanvk_v7.a.p/panvk_vX_cmd_push_constant.c.o
+[831/1169] Compiling C object src/panfrost/vulkan/libpanvk_v7.a.p/panvk_vX_cmd_draw.c.o
+[832/1169] Compiling C object src/panfrost/vulkan/libpanvk_v7.a.p/panvk_vX_cmd_frame_shaders.c.o
+[833/1169] Compiling C object src/panfrost/vulkan/libpanvk_v7.a.p/panvk_vX_descriptor_set_layout.c.o
+[834/1169] Compiling C object src/panfrost/vulkan/libpanvk_v7.a.p/panvk_vX_descriptor_set.c.o
+[835/1169] Compiling C object src/panfrost/vulkan/libpanvk_v7.a.p/panvk_vX_device.c.o
+[836/1169] Compiling C object src/panfrost/vulkan/libpanvk_v7.a.p/panvk_vX_precomp_cache.c.o
+[837/1169] Compiling C object src/panfrost/vulkan/libpanvk_v7.a.p/panvk_vX_query_pool.c.o
+[838/1169] Compiling C object src/panfrost/vulkan/libpanvk_v7.a.p/panvk_vX_cmd_meta.c.o
+[839/1169] Compiling C object src/panfrost/vulkan/libpanvk_v7.a.p/panvk_vX_image_view.c.o
+[840/1169] Compiling C object src/panfrost/vulkan/libpanvk_v7.a.p/panvk_vX_physical_device.c.o
+[841/1169] Compiling C object src/panfrost/vulkan/libpanvk_v7.a.p/panvk_vX_sampler.c.o
+[842/1169] Compiling C object src/panfrost/vulkan/libpanvk_v7.a.p/panvk_vX_nir_lower_input_attachment_loads.c.o
+[843/1169] Compiling C object src/panfrost/vulkan/libpanvk_v7.a.p/panvk_vX_nir_lower_descriptors.c.o
+[844/1169] Compiling C object src/panfrost/vulkan/libpanvk_v7.a.p/jm_panvk_vX_cmd_buffer.c.o
+[845/1169] Compiling C object src/panfrost/vulkan/libpanvk_v7.a.p/bifrost_panvk_vX_meta_desc_copy.c.o
+[846/1169] Compiling C object src/panfrost/vulkan/libpanvk_v7.a.p/jm_panvk_vX_cmd_dispatch.c.o
+[847/1169] Compiling C object src/panfrost/vulkan/libpanvk_v7.a.p/jm_panvk_vX_cmd_event.c.o
+[848/1169] Compiling C object src/panfrost/vulkan/libpanvk_v7.a.p/jm_panvk_vX_cmd_query.c.o
+[849/1169] Compiling C object src/panfrost/vulkan/libpanvk_v7.a.p/jm_panvk_vX_cmd_precomp.c.o
+[850/1169] Compiling C object src/panfrost/vulkan/libpanvk_v7.a.p/panvk_vX_shader.c.o
+[851/1169] Compiling C object src/panfrost/vulkan/libpanvk_v9.a.p/meson-generated_.._.._libpan_libpan_shaders_v9.c.o
+[852/1169] Compiling C object src/panfrost/vulkan/libpanvk_v7.a.p/jm_panvk_vX_event.c.o
+[853/1169] Compiling C object src/panfrost/vulkan/libpanvk_v7.a.p/jm_panvk_vX_gpu_queue.c.o
+../../work/mesa/src/panfrost/vulkan/jm/panvk_vX_gpu_queue.c:185:10: warning: misleading indentation; statement is not part of the previous 'if' [-Wmisleading-indentation]
+  185 |          if (unlikely(!queue->warmed_up)) {
+      |          ^
+../../work/mesa/src/panfrost/vulkan/jm/panvk_vX_gpu_queue.c:183:7: note: previous statement is here
+  183 |       if (batch->timestamps)
+      |       ^
+1 warning generated.
+[854/1169] Compiling C++ object src/panfrost/vulkan/libpanvk_v9.a.p/meson-generated_.._.._libpan_libpan_v9.cpp.o
+[855/1169] Compiling C object src/panfrost/vulkan/libpanvk_v7.a.p/jm_panvk_vX_cmd_draw.c.o
+[856/1169] Compiling C object src/panfrost/vulkan/libpanvk_v9.a.p/panvk_vX_blend.c.o
+[857/1169] Compiling C object src/panfrost/vulkan/libpanvk_v9.a.p/panvk_vX_buffer_view.c.o
+[858/1169] Compiling C object src/panfrost/vulkan/libpanvk_v9.a.p/panvk_vX_cmd_dispatch.c.o
+[859/1169] Compiling C object src/panfrost/vulkan/libpanvk_v9.a.p/panvk_vX_cmd_desc_state.c.o
+[860/1169] Compiling C object src/panfrost/vulkan/libpanvk_v9.a.p/panvk_vX_cmd_push_constant.c.o
+[861/1169] Compiling C object src/panfrost/vulkan/libpanvk_v9.a.p/panvk_vX_cmd_draw.c.o
+[862/1169] Compiling C object src/panfrost/vulkan/libpanvk_v9.a.p/panvk_vX_cmd_frame_shaders.c.o
+[863/1169] Compiling C object src/panfrost/vulkan/libpanvk_v9.a.p/panvk_vX_descriptor_set_layout.c.o
+[864/1169] Compiling C object src/panfrost/vulkan/libpanvk_v9.a.p/panvk_vX_descriptor_set.c.o
+[865/1169] Compiling C object src/panfrost/vulkan/libpanvk_v9.a.p/panvk_vX_device.c.o
+[866/1169] Compiling C object src/panfrost/vulkan/libpanvk_v9.a.p/panvk_vX_precomp_cache.c.o
+[867/1169] Compiling C object src/panfrost/vulkan/libpanvk_v9.a.p/panvk_vX_query_pool.c.o
+[868/1169] Compiling C object src/panfrost/vulkan/libpanvk_v9.a.p/panvk_vX_cmd_meta.c.o
+[869/1169] Compiling C object src/panfrost/vulkan/libpanvk_v9.a.p/panvk_vX_image_view.c.o
+[870/1169] Compiling C object src/panfrost/vulkan/libpanvk_v9.a.p/panvk_vX_physical_device.c.o
+[871/1169] Compiling C object src/panfrost/vulkan/libpanvk_v9.a.p/panvk_vX_sampler.c.o
+[872/1169] Compiling C object src/panfrost/vulkan/libpanvk_v9.a.p/panvk_vX_nir_lower_input_attachment_loads.c.o
+[873/1169] Compiling C object src/panfrost/vulkan/libpanvk_v9.a.p/panvk_vX_nir_lower_descriptors.c.o
+[874/1169] Compiling C object src/panfrost/vulkan/libpanvk_v9.a.p/jm_panvk_vX_cmd_buffer.c.o
+[875/1169] Compiling C object src/panfrost/vulkan/libpanvk_v9.a.p/jm_panvk_vX_cmd_dispatch.c.o
+[876/1169] Compiling C object src/panfrost/vulkan/libpanvk_v9.a.p/jm_panvk_vX_cmd_event.c.o
+[877/1169] Compiling C object src/panfrost/vulkan/libpanvk_v9.a.p/jm_panvk_vX_cmd_query.c.o
+[878/1169] Compiling C object src/panfrost/vulkan/libpanvk_v9.a.p/jm_panvk_vX_cmd_precomp.c.o
+[879/1169] Compiling C object src/panfrost/vulkan/libpanvk_v9.a.p/jm_panvk_vX_cmd_draw.c.o
+[880/1169] Compiling C object src/panfrost/vulkan/libpanvk_v9.a.p/jm_panvk_vX_event.c.o
+[881/1169] Compiling C object src/panfrost/vulkan/libpanvk_v10.a.p/meson-generated_.._.._libpan_libpan_shaders_v10.c.o
+[882/1169] Compiling C object src/panfrost/vulkan/libpanvk_v9.a.p/csf_panvk_gpu_prerast.c.o
+[883/1169] Compiling C object src/panfrost/vulkan/libpanvk_v9.a.p/jm_panvk_vX_gpu_queue.c.o
+../../work/mesa/src/panfrost/vulkan/jm/panvk_vX_gpu_queue.c:185:10: warning: misleading indentation; statement is not part of the previous 'if' [-Wmisleading-indentation]
+  185 |          if (unlikely(!queue->warmed_up)) {
+      |          ^
+../../work/mesa/src/panfrost/vulkan/jm/panvk_vX_gpu_queue.c:183:7: note: previous statement is here
+  183 |       if (batch->timestamps)
+      |       ^
+1 warning generated.
+[884/1169] Compiling C++ object src/panfrost/vulkan/libpanvk_v10.a.p/meson-generated_.._.._libpan_libpan_v10.cpp.o
+[885/1169] Compiling C object src/panfrost/vulkan/libpanvk_v10.a.p/panvk_vX_buffer_view.c.o
+[886/1169] Compiling C object src/panfrost/vulkan/libpanvk_v9.a.p/panvk_vX_shader.c.o
+[887/1169] Compiling C object src/panfrost/vulkan/libpanvk_v10.a.p/panvk_vX_cmd_desc_state.c.o
+[888/1169] Compiling C object src/panfrost/vulkan/libpanvk_v10.a.p/panvk_vX_blend.c.o
+[889/1169] Compiling C object src/panfrost/vulkan/libpanvk_v10.a.p/panvk_vX_cmd_dispatch.c.o
+[890/1169] Compiling C object src/panfrost/vulkan/libpanvk_v10.a.p/panvk_vX_cmd_push_constant.c.o
+[891/1169] Compiling C object src/panfrost/vulkan/libpanvk_v10.a.p/panvk_vX_cmd_frame_shaders.c.o
+[892/1169] Compiling C object src/panfrost/vulkan/libpanvk_v10.a.p/panvk_vX_cmd_draw.c.o
+[893/1169] Compiling C object src/panfrost/vulkan/libpanvk_v10.a.p/panvk_vX_descriptor_set_layout.c.o
+[894/1169] Compiling C object src/panfrost/vulkan/libpanvk_v10.a.p/panvk_vX_descriptor_set.c.o
+[895/1169] Compiling C object src/panfrost/vulkan/libpanvk_v10.a.p/panvk_vX_device.c.o
+[896/1169] Compiling C object src/panfrost/vulkan/libpanvk_v10.a.p/panvk_vX_precomp_cache.c.o
+[897/1169] Compiling C object src/panfrost/vulkan/libpanvk_v10.a.p/panvk_vX_query_pool.c.o
+[898/1169] Compiling C object src/panfrost/vulkan/libpanvk_v10.a.p/panvk_vX_cmd_meta.c.o
+[899/1169] Compiling C object src/panfrost/vulkan/libpanvk_v10.a.p/panvk_vX_physical_device.c.o
+[900/1169] Compiling C object src/panfrost/vulkan/libpanvk_v10.a.p/panvk_vX_image_view.c.o
+[901/1169] Compiling C object src/panfrost/vulkan/libpanvk_v10.a.p/panvk_vX_sampler.c.o
+[902/1169] Compiling C object src/panfrost/vulkan/libpanvk_v10.a.p/panvk_vX_nir_lower_input_attachment_loads.c.o
+[903/1169] Compiling C object src/panfrost/vulkan/libpanvk_v10.a.p/panvk_vX_nir_lower_descriptors.c.o
+[904/1169] Compiling C object src/panfrost/vulkan/libpanvk_v10.a.p/csf_panvk_gpu_prerast.c.o
+[905/1169] Compiling C object src/panfrost/vulkan/libpanvk_v10.a.p/csf_panvk_vX_cmd_cond_render.c.o
+[906/1169] Compiling C object src/panfrost/vulkan/libpanvk_v10.a.p/csf_panvk_vX_cmd_dispatch.c.o
+[907/1169] Compiling C object src/panfrost/vulkan/libpanvk_v10.a.p/csf_panvk_vX_cmd_buffer.c.o
+[908/1169] Compiling C object src/panfrost/vulkan/libpanvk_v10.a.p/csf_panvk_vX_cmd_event.c.o
+[909/1169] Compiling C object src/panfrost/vulkan/libpanvk_v10.a.p/panvk_vX_shader.c.o
+[910/1169] Compiling C object src/panfrost/vulkan/libpanvk_v10.a.p/csf_panvk_vX_event.c.o
+[911/1169] Compiling C object src/panfrost/vulkan/libpanvk_v10.a.p/csf_panvk_vX_cmd_precomp.c.o
+[912/1169] Compiling C object src/panfrost/vulkan/libpanvk_v10.a.p/csf_panvk_vX_cmd_query.c.o
+[913/1169] Compiling C object src/panfrost/vulkan/libpanvk_v10.a.p/csf_panvk_vX_instr.c.o
+[914/1169] Compiling C object src/panfrost/vulkan/libpanvk_v10.a.p/csf_panvk_vX_gpu_queue.c.o
+../../work/mesa/src/panfrost/vulkan/csf/panvk_vX_gpu_queue.c:928:7: warning: label followed by a declaration is a C23 extension [-Wc23-extensions]
+  928 |       int64_t now = os_time_get_nano();
+      |       ^
+1 warning generated.
+[915/1169] Compiling C object src/panfrost/vulkan/libpanvk_v11.a.p/meson-generated_.._.._libpan_libpan_shaders_v11.c.o
+[916/1169] Compiling C object src/panfrost/vulkan/libpanvk_v10.a.p/csf_panvk_vX_exception_handler.c.o
+[917/1169] Compiling C object src/panfrost/vulkan/libpanvk_v10.a.p/csf_panvk_vX_utrace.c.o
+[918/1169] Compiling C++ object src/panfrost/vulkan/libpanvk_v11.a.p/meson-generated_.._.._libpan_libpan_v11.cpp.o
+[919/1169] Compiling C object src/panfrost/vulkan/libpanvk_v11.a.p/panvk_vX_buffer_view.c.o
+[920/1169] Compiling C object src/panfrost/vulkan/libpanvk_v11.a.p/panvk_vX_blend.c.o
+[921/1169] Compiling C object src/panfrost/vulkan/libpanvk_v11.a.p/panvk_vX_cmd_desc_state.c.o
+[922/1169] Compiling C object src/panfrost/vulkan/libpanvk_v11.a.p/panvk_vX_cmd_dispatch.c.o
+[923/1169] Compiling C object src/panfrost/vulkan/libpanvk_v11.a.p/panvk_vX_cmd_frame_shaders.c.o
+[924/1169] Compiling C object src/panfrost/vulkan/libpanvk_v11.a.p/panvk_vX_cmd_draw.c.o
+[925/1169] Compiling C object src/panfrost/vulkan/libpanvk_v11.a.p/panvk_vX_cmd_push_constant.c.o
+[926/1169] Compiling C object src/panfrost/vulkan/libpanvk_v11.a.p/panvk_vX_descriptor_set.c.o
+[927/1169] Compiling C object src/panfrost/vulkan/libpanvk_v11.a.p/panvk_vX_descriptor_set_layout.c.o
+[928/1169] Compiling C object src/panfrost/vulkan/libpanvk_v11.a.p/panvk_vX_cmd_meta.c.o
+[929/1169] Compiling C object src/panfrost/vulkan/libpanvk_v11.a.p/panvk_vX_device.c.o
+[930/1169] Compiling C object src/panfrost/vulkan/libpanvk_v11.a.p/panvk_vX_physical_device.c.o
+[931/1169] Compiling C object src/panfrost/vulkan/libpanvk_v11.a.p/panvk_vX_precomp_cache.c.o
+[932/1169] Compiling C object src/panfrost/vulkan/libpanvk_v11.a.p/panvk_vX_query_pool.c.o
+[933/1169] Compiling C object src/panfrost/vulkan/libpanvk_v11.a.p/panvk_vX_image_view.c.o
+[934/1169] Compiling C object src/panfrost/vulkan/libpanvk_v11.a.p/panvk_vX_nir_lower_input_attachment_loads.c.o
+[935/1169] Compiling C object src/panfrost/vulkan/libpanvk_v11.a.p/panvk_vX_nir_lower_descriptors.c.o
+[936/1169] Compiling C object src/panfrost/vulkan/libpanvk_v11.a.p/panvk_vX_sampler.c.o
+[937/1169] Compiling C object src/panfrost/vulkan/libpanvk_v11.a.p/csf_panvk_gpu_prerast.c.o
+[938/1169] Compiling C object src/panfrost/vulkan/libpanvk_v11.a.p/csf_panvk_vX_cmd_cond_render.c.o
+[939/1169] Compiling C object src/panfrost/vulkan/libpanvk_v11.a.p/csf_panvk_vX_cmd_dispatch.c.o
+[940/1169] Compiling C object src/panfrost/vulkan/libpanvk_v11.a.p/csf_panvk_vX_cmd_buffer.c.o
+[941/1169] Compiling C object src/panfrost/vulkan/libpanvk_v11.a.p/panvk_vX_shader.c.o
+[942/1169] Compiling C object src/panfrost/vulkan/libpanvk_v10.a.p/csf_panvk_vX_cmd_draw.c.o
+[943/1169] Compiling C object src/panfrost/vulkan/libpanvk_v11.a.p/csf_panvk_vX_cmd_event.c.o
+[944/1169] Compiling C object src/panfrost/vulkan/libpanvk_v11.a.p/csf_panvk_vX_event.c.o
+[945/1169] Compiling C object src/panfrost/vulkan/libpanvk_v11.a.p/csf_panvk_vX_cmd_precomp.c.o
+[946/1169] Compiling C object src/panfrost/vulkan/libpanvk_v11.a.p/csf_panvk_vX_cmd_query.c.o
+[947/1169] Compiling C object src/panfrost/vulkan/libpanvk_v11.a.p/csf_panvk_vX_gpu_queue.c.o
+../../work/mesa/src/panfrost/vulkan/csf/panvk_vX_gpu_queue.c:928:7: warning: label followed by a declaration is a C23 extension [-Wc23-extensions]
+  928 |       int64_t now = os_time_get_nano();
+      |       ^
+1 warning generated.
+[948/1169] Compiling C object src/panfrost/vulkan/libpanvk_v11.a.p/csf_panvk_vX_instr.c.o
+[949/1169] Compiling C object src/panfrost/vulkan/libpanvk_v12.a.p/meson-generated_.._.._libpan_libpan_shaders_v12.c.o
+[950/1169] Compiling C object src/panfrost/vulkan/libpanvk_v11.a.p/csf_panvk_vX_utrace.c.o
+[951/1169] Compiling C++ object src/panfrost/vulkan/libpanvk_v12.a.p/meson-generated_.._.._libpan_libpan_v12.cpp.o
+[952/1169] Compiling C object src/panfrost/vulkan/libpanvk_v11.a.p/csf_panvk_vX_exception_handler.c.o
+[953/1169] Compiling C object src/panfrost/vulkan/libpanvk_v12.a.p/panvk_vX_buffer_view.c.o
+[954/1169] Compiling C object src/panfrost/vulkan/libpanvk_v12.a.p/panvk_vX_cmd_desc_state.c.o
+[955/1169] Compiling C object src/panfrost/vulkan/libpanvk_v12.a.p/panvk_vX_blend.c.o
+[956/1169] Compiling C object src/panfrost/vulkan/libpanvk_v12.a.p/panvk_vX_cmd_dispatch.c.o
+[957/1169] Compiling C object src/panfrost/vulkan/libpanvk_v12.a.p/panvk_vX_cmd_frame_shaders.c.o
+[958/1169] Compiling C object src/panfrost/vulkan/libpanvk_v12.a.p/panvk_vX_cmd_draw.c.o
+[959/1169] Compiling C object src/panfrost/vulkan/libpanvk_v12.a.p/panvk_vX_cmd_push_constant.c.o
+[960/1169] Compiling C object src/panfrost/vulkan/libpanvk_v12.a.p/panvk_vX_descriptor_set.c.o
+[961/1169] Compiling C object src/panfrost/vulkan/libpanvk_v12.a.p/panvk_vX_descriptor_set_layout.c.o
+[962/1169] Compiling C object src/panfrost/vulkan/libpanvk_v12.a.p/panvk_vX_cmd_meta.c.o
+[963/1169] Compiling C object src/panfrost/vulkan/libpanvk_v12.a.p/panvk_vX_device.c.o
+[964/1169] Compiling C object src/panfrost/vulkan/libpanvk_v11.a.p/csf_panvk_vX_cmd_draw.c.o
+[965/1169] Compiling C object src/panfrost/vulkan/libpanvk_v12.a.p/panvk_vX_physical_device.c.o
+[966/1169] Compiling C object src/panfrost/vulkan/libpanvk_v12.a.p/panvk_vX_precomp_cache.c.o
+[967/1169] Compiling C object src/panfrost/vulkan/libpanvk_v12.a.p/panvk_vX_query_pool.c.o
+[968/1169] Compiling C object src/panfrost/vulkan/libpanvk_v12.a.p/panvk_vX_image_view.c.o
+[969/1169] Compiling C object src/panfrost/vulkan/libpanvk_v12.a.p/panvk_vX_sampler.c.o
+[970/1169] Compiling C object src/panfrost/vulkan/libpanvk_v12.a.p/panvk_vX_nir_lower_input_attachment_loads.c.o
+[971/1169] Compiling C object src/panfrost/vulkan/libpanvk_v12.a.p/panvk_vX_nir_lower_descriptors.c.o
+[972/1169] Compiling C object src/panfrost/vulkan/libpanvk_v12.a.p/csf_panvk_gpu_prerast.c.o
+[973/1169] Compiling C object src/panfrost/vulkan/libpanvk_v12.a.p/csf_panvk_vX_cmd_cond_render.c.o
+[974/1169] Compiling C object src/panfrost/vulkan/libpanvk_v12.a.p/csf_panvk_vX_cmd_dispatch.c.o
+[975/1169] Compiling C object src/panfrost/vulkan/libpanvk_v12.a.p/csf_panvk_vX_cmd_buffer.c.o
+[976/1169] Compiling C object src/panfrost/vulkan/libpanvk_v12.a.p/csf_panvk_vX_cmd_event.c.o
+[977/1169] Compiling C object src/panfrost/vulkan/libpanvk_v12.a.p/panvk_vX_shader.c.o
+[978/1169] Compiling C object src/panfrost/vulkan/libpanvk_v12.a.p/csf_panvk_vX_cmd_precomp.c.o
+[979/1169] Compiling C object src/panfrost/vulkan/libpanvk_v12.a.p/csf_panvk_vX_event.c.o
+[980/1169] Compiling C object src/panfrost/vulkan/libpanvk_v12.a.p/csf_panvk_vX_cmd_query.c.o
+[981/1169] Compiling C object src/panfrost/vulkan/libpanvk_v12.a.p/csf_panvk_vX_instr.c.o
+[982/1169] Compiling C object src/panfrost/vulkan/libpanvk_v12.a.p/csf_panvk_vX_gpu_queue.c.o
+../../work/mesa/src/panfrost/vulkan/csf/panvk_vX_gpu_queue.c:928:7: warning: label followed by a declaration is a C23 extension [-Wc23-extensions]
+  928 |       int64_t now = os_time_get_nano();
+      |       ^
+1 warning generated.
+[983/1169] Compiling C object src/panfrost/vulkan/libpanvk_v13.a.p/meson-generated_.._.._libpan_libpan_shaders_v13.c.o
+[984/1169] Compiling C object src/panfrost/vulkan/libpanvk_v12.a.p/csf_panvk_vX_utrace.c.o
+[985/1169] Compiling C++ object src/panfrost/vulkan/libpanvk_v13.a.p/meson-generated_.._.._libpan_libpan_v13.cpp.o
+[986/1169] Compiling C object src/panfrost/vulkan/libpanvk_v12.a.p/csf_panvk_vX_exception_handler.c.o
+[987/1169] Compiling C object src/panfrost/vulkan/libpanvk_v13.a.p/panvk_vX_buffer_view.c.o
+[988/1169] Compiling C object src/panfrost/vulkan/libpanvk_v13.a.p/panvk_vX_blend.c.o
+[989/1169] Compiling C object src/panfrost/vulkan/libpanvk_v13.a.p/panvk_vX_cmd_desc_state.c.o
+[990/1169] Compiling C object src/panfrost/vulkan/libpanvk_v13.a.p/panvk_vX_cmd_dispatch.c.o
+[991/1169] Compiling C object src/panfrost/vulkan/libpanvk_v13.a.p/panvk_vX_cmd_draw.c.o
+[992/1169] Compiling C object src/panfrost/vulkan/libpanvk_v13.a.p/panvk_vX_cmd_frame_shaders.c.o
+[993/1169] Compiling C object src/panfrost/vulkan/libpanvk_v13.a.p/panvk_vX_cmd_push_constant.c.o
+[994/1169] Compiling C object src/panfrost/vulkan/libpanvk_v13.a.p/panvk_vX_descriptor_set.c.o
+[995/1169] Compiling C object src/panfrost/vulkan/libpanvk_v13.a.p/panvk_vX_descriptor_set_layout.c.o
+[996/1169] Compiling C object src/panfrost/vulkan/libpanvk_v13.a.p/panvk_vX_cmd_meta.c.o
+[997/1169] Compiling C object src/panfrost/vulkan/libpanvk_v12.a.p/csf_panvk_vX_cmd_draw.c.o
+[998/1169] Compiling C object src/panfrost/vulkan/libpanvk_v13.a.p/panvk_vX_device.c.o
+[999/1169] Compiling C object src/panfrost/vulkan/libpanvk_v13.a.p/panvk_vX_physical_device.c.o
+[1000/1169] Compiling C object src/panfrost/vulkan/libpanvk_v13.a.p/panvk_vX_precomp_cache.c.o
+[1001/1169] Compiling C object src/panfrost/vulkan/libpanvk_v13.a.p/panvk_vX_image_view.c.o
+[1002/1169] Compiling C object src/panfrost/vulkan/libpanvk_v13.a.p/panvk_vX_query_pool.c.o
+[1003/1169] Compiling C object src/panfrost/vulkan/libpanvk_v13.a.p/panvk_vX_sampler.c.o
+[1004/1169] Compiling C object src/panfrost/vulkan/libpanvk_v13.a.p/panvk_vX_nir_lower_input_attachment_loads.c.o
+[1005/1169] Compiling C object src/panfrost/vulkan/libpanvk_v13.a.p/panvk_vX_nir_lower_descriptors.c.o
+[1006/1169] Compiling C object src/panfrost/vulkan/libpanvk_v13.a.p/csf_panvk_gpu_prerast.c.o
+[1007/1169] Compiling C object src/panfrost/vulkan/libpanvk_v13.a.p/csf_panvk_vX_cmd_cond_render.c.o
+[1008/1169] Compiling C object src/panfrost/vulkan/libpanvk_v13.a.p/csf_panvk_vX_cmd_dispatch.c.o
+[1009/1169] Compiling C object src/panfrost/vulkan/libpanvk_v13.a.p/csf_panvk_vX_cmd_buffer.c.o
+[1010/1169] Compiling C object src/panfrost/vulkan/libpanvk_v13.a.p/csf_panvk_vX_cmd_event.c.o
+[1011/1169] Compiling C object src/panfrost/vulkan/libpanvk_v13.a.p/panvk_vX_shader.c.o
+[1012/1169] Compiling C object src/panfrost/vulkan/libpanvk_v13.a.p/csf_panvk_vX_event.c.o
+[1013/1169] Compiling C object src/panfrost/vulkan/libpanvk_v13.a.p/csf_panvk_vX_cmd_precomp.c.o
+[1014/1169] Compiling C object src/panfrost/vulkan/libpanvk_v13.a.p/csf_panvk_vX_cmd_query.c.o
+[1015/1169] Compiling C object src/panfrost/vulkan/libpanvk_v13.a.p/csf_panvk_vX_instr.c.o
+[1016/1169] Compiling C object src/panfrost/vulkan/libpanvk_v13.a.p/csf_panvk_vX_gpu_queue.c.o
+../../work/mesa/src/panfrost/vulkan/csf/panvk_vX_gpu_queue.c:928:7: warning: label followed by a declaration is a C23 extension [-Wc23-extensions]
+  928 |       int64_t now = os_time_get_nano();
+      |       ^
+1 warning generated.
+[1017/1169] Compiling C object src/panfrost/vulkan/libpanvk_v14.a.p/meson-generated_.._.._libpan_libpan_shaders_v14.c.o
+[1018/1169] Compiling C++ object src/panfrost/vulkan/libpanvk_v14.a.p/meson-generated_.._.._libpan_libpan_v14.cpp.o
+[1019/1169] Compiling C object src/panfrost/vulkan/libpanvk_v13.a.p/csf_panvk_vX_utrace.c.o
+[1020/1169] Compiling C object src/panfrost/vulkan/libpanvk_v13.a.p/csf_panvk_vX_exception_handler.c.o
+[1021/1169] Compiling C object src/panfrost/vulkan/libpanvk_v14.a.p/panvk_vX_buffer_view.c.o
+[1022/1169] Compiling C object src/panfrost/vulkan/libpanvk_v14.a.p/panvk_vX_blend.c.o
+[1023/1169] Compiling C object src/panfrost/vulkan/libpanvk_v14.a.p/panvk_vX_cmd_desc_state.c.o
+[1024/1169] Compiling C object src/panfrost/vulkan/libpanvk_v14.a.p/panvk_vX_cmd_dispatch.c.o
+[1025/1169] Compiling C object src/panfrost/vulkan/libpanvk_v14.a.p/panvk_vX_cmd_frame_shaders.c.o
+[1026/1169] Compiling C object src/panfrost/vulkan/libpanvk_v14.a.p/panvk_vX_cmd_draw.c.o
+[1027/1169] Compiling C object src/panfrost/vulkan/libpanvk_v14.a.p/panvk_vX_cmd_push_constant.c.o
+[1028/1169] Compiling C object src/panfrost/vulkan/libpanvk_v14.a.p/panvk_vX_descriptor_set.c.o
+[1029/1169] Compiling C object src/panfrost/vulkan/libpanvk_v14.a.p/panvk_vX_descriptor_set_layout.c.o
+[1030/1169] Compiling C object src/panfrost/vulkan/libpanvk_v14.a.p/panvk_vX_device.c.o
+[1031/1169] Compiling C object src/panfrost/vulkan/libpanvk_v14.a.p/panvk_vX_cmd_meta.c.o
+[1032/1169] Compiling C object src/panfrost/vulkan/libpanvk_v13.a.p/csf_panvk_vX_cmd_draw.c.o
+[1033/1169] Compiling C object src/panfrost/vulkan/libpanvk_v14.a.p/panvk_vX_precomp_cache.c.o
+[1034/1169] Compiling C object src/panfrost/vulkan/libpanvk_v14.a.p/panvk_vX_physical_device.c.o
+[1035/1169] Compiling C object src/panfrost/vulkan/libpanvk_v14.a.p/panvk_vX_image_view.c.o
+[1036/1169] Compiling C object src/panfrost/vulkan/libpanvk_v14.a.p/panvk_vX_query_pool.c.o
+[1037/1169] Compiling C object src/panfrost/vulkan/libpanvk_v14.a.p/panvk_vX_sampler.c.o
+[1038/1169] Compiling C object src/panfrost/vulkan/libpanvk_v14.a.p/panvk_vX_nir_lower_input_attachment_loads.c.o
+[1039/1169] Compiling C object src/panfrost/vulkan/libpanvk_v14.a.p/panvk_vX_nir_lower_descriptors.c.o
+[1040/1169] Compiling C object src/panfrost/vulkan/libpanvk_v14.a.p/csf_panvk_gpu_prerast.c.o
+[1041/1169] Compiling C object src/panfrost/vulkan/libpanvk_v14.a.p/csf_panvk_vX_cmd_cond_render.c.o
+[1042/1169] Compiling C object src/panfrost/vulkan/libpanvk_v14.a.p/csf_panvk_vX_cmd_dispatch.c.o
+[1043/1169] Compiling C object src/panfrost/vulkan/libpanvk_v14.a.p/csf_panvk_vX_cmd_buffer.c.o
+[1044/1169] Compiling C object src/panfrost/vulkan/libpanvk_v14.a.p/csf_panvk_vX_cmd_event.c.o
+[1045/1169] Compiling C object src/panfrost/vulkan/libpanvk_v14.a.p/panvk_vX_shader.c.o
+[1046/1169] Compiling C object src/panfrost/vulkan/libpanvk_v14.a.p/csf_panvk_vX_event.c.o
+[1047/1169] Compiling C object src/panfrost/vulkan/libpanvk_v14.a.p/csf_panvk_vX_cmd_precomp.c.o
+[1048/1169] Compiling C object src/panfrost/vulkan/libpanvk_v14.a.p/csf_panvk_vX_cmd_query.c.o
+[1049/1169] Compiling C object src/panfrost/vulkan/libpanvk_v14.a.p/csf_panvk_vX_gpu_queue.c.o
+../../work/mesa/src/panfrost/vulkan/csf/panvk_vX_gpu_queue.c:928:7: warning: label followed by a declaration is a C23 extension [-Wc23-extensions]
+  928 |       int64_t now = os_time_get_nano();
+      |       ^
+1 warning generated.
+[1050/1169] Compiling C object src/panfrost/vulkan/libpanvk_v14.a.p/csf_panvk_vX_instr.c.o
+[1051/1169] Compiling C object src/panfrost/vulkan/libpanvk_v14.a.p/csf_panvk_vX_utrace.c.o
+[1052/1169] Compiling C object subprojects/expat-2.5.0/libexpat.so.p/lib_xmlrole.c.o
+[1053/1169] Compiling C object src/panfrost/vulkan/libpanvk_v14.a.p/csf_panvk_vX_exception_handler.c.o
+[1054/1169] Linking static target src/c11/impl/libmesa_util_c11.a
+[1055/1169] Generating symbol file src/android_stub/liblog.so.p/liblog.so.symbols
+[1056/1169] Compiling C object subprojects/expat-2.5.0/libexpat.so.p/lib_xmlparse.c.o
+[1057/1169] Generating symbol file src/android_stub/libnativewindow.so.p/libnativewindow.so.symbols
+[1058/1169] Generating symbol file src/android_stub/libsync.so.p/libsync.so.symbols
+[1059/1169] Linking static target src/android_stub/libhardware.a
+[1060/1169] Linking static target src/util/u_gralloc/lib_mesa_u_gralloc.a
+[1061/1169] Linking static target src/util/blake3/libblake3.a
+[1062/1169] Linking static target src/util/libmesa_util_simd.a
+[1063/1169] Linking static target src/util/libmesa_util.a
+[1064/1169] Linking static target src/util/libxmlconfig.a
+[1065/1169] Linking static target src/x11/libloader_x11.a
+[1066/1169] Linking static target src/loader/libloader.a
+[1067/1169] Linking static target src/compiler/libcompiler.a
+[1068/1169] Linking static target src/compiler/nir/libnir.a
+[1069/1169] Linking static target src/compiler/spirv/libvtn.a
+[1070/1169] Linking static target src/poly/nir/liblibpoly_nir.a
+[1071/1169] Linking static target src/vulkan/util/libvulkan_util.a
+[1072/1169] Generating symbol file src/android_stub/libbacktrace.so.p/libbacktrace.so.symbols
+[1073/1169] Linking static target src/vulkan/runtime/libvulkan_runtime.a
+[1074/1169] Linking static target src/vulkan/runtime/libvulkan_lite_runtime.a
+[1075/1169] Linking static target src/vulkan/runtime/libvulkan_instance.a
+[1076/1169] Linking static target src/vulkan/wsi/libvulkan_wsi.a
+[1077/1169] Linking static target src/panfrost/shared/libpanfrost_shared.a
+[1078/1169] Linking static target src/panfrost/model/libpanfrost_model_lib.a
+[1079/1169] Linking static target src/panfrost/genxml/libpandecode-arch-v4.a
+[1080/1169] Linking static target src/panfrost/genxml/libpandecode-arch-v5.a
+[1081/1169] Linking static target src/panfrost/genxml/libpandecode-arch-v6.a
+[1082/1169] Linking static target src/panfrost/genxml/libpandecode-arch-v7.a
+[1083/1169] Linking static target src/panfrost/genxml/libpandecode-arch-v9.a
+[1084/1169] Linking static target src/panfrost/genxml/libpandecode-arch-v10.a
+[1085/1169] Linking static target src/panfrost/genxml/libpandecode-arch-v11.a
+[1086/1169] Linking static target src/panfrost/genxml/libpandecode-arch-v12.a
+[1087/1169] Linking static target src/panfrost/genxml/libpandecode-arch-v13.a
+[1088/1169] Linking static target src/panfrost/genxml/libpandecode-arch-v14.a
+[1089/1169] Linking static target src/panfrost/genxml/libpanfrost_decode.a
+[1090/1169] Linking static target src/panfrost/lib/kmod/libpankmod_lib.a
+[1091/1169] Linking static target src/panfrost/lib/libpan-format-v5.a
+[1092/1169] Linking static target src/panfrost/lib/libpan-format-v6.a
+[1093/1169] Linking static target src/panfrost/lib/libpan-format-v7.a
+[1094/1169] Linking static target src/panfrost/lib/libpan-format-v9.a
+[1095/1169] Linking static target src/panfrost/lib/libpan-format-v10.a
+[1096/1169] Linking static target src/panfrost/lib/libpan-format-v11.a
+[1097/1169] Linking static target src/panfrost/lib/libpan-format-v13.a
+[1098/1169] Linking static target src/panfrost/lib/libpan-format-v12.a
+[1099/1169] Linking static target src/panfrost/lib/libpan-format-v14.a
+[1100/1169] Linking static target src/panfrost/lib/libpan-arch-v4.a
+[1101/1169] Linking static target src/panfrost/lib/libpan-arch-v5.a
+[1102/1169] Linking static target src/panfrost/lib/libpan-arch-v6.a
+[1103/1169] Linking static target src/panfrost/lib/libpan-arch-v7.a
+[1104/1169] Linking static target src/panfrost/lib/libpan-arch-v9.a
+[1105/1169] Linking static target src/panfrost/lib/libpan-arch-v10.a
+[1106/1169] Linking static target src/panfrost/lib/libpan-arch-v11.a
+[1107/1169] Linking static target src/panfrost/lib/libpan-arch-v12.a
+[1108/1169] Linking static target src/panfrost/lib/libpan-arch-v13.a
+[1109/1169] Linking static target src/panfrost/lib/libpan-arch-v14.a
+[1110/1169] Linking static target src/panfrost/lib/libpanfrost_lib.a
+[1111/1169] Linking static target src/panfrost/compiler/bifrost/valhall/libpanfrost_valhall_disasm.a
+[1112/1169] Linking static target src/panfrost/compiler/bifrost/libpanfrost_bifrost_disasm.a
+[1113/1169] Linking static target src/panfrost/compiler/bifrost/libpanfrost_bifrost.a
+[1114/1169] Linking static target src/panfrost/compiler/midgard/libpanfrost_midgard_disasm.a
+[1115/1169] Linking static target src/panfrost/compiler/midgard/libpanfrost_midgard.a
+[1116/1169] Linking static target src/panfrost/compiler/libpanfrost_compiler.a
+[1117/1169] Compiling C object subprojects/expat-2.5.0/libexpat.so.p/lib_xmltok.c.o
+[1118/1169] Compiling C object src/panfrost/perf/libpanfrost_perf.a.p/meson-generated_.._mali_perf_g31.c.o
+[1119/1169] Compiling C object src/panfrost/perf/libpanfrost_perf.a.p/meson-generated_.._mali_perf_g1.c.o
+[1120/1169] Compiling C object src/panfrost/perf/libpanfrost_perf.a.p/meson-generated_.._mali_perf_g51.c.o
+[1121/1169] Compiling C object src/panfrost/perf/libpanfrost_perf.a.p/meson-generated_.._mali_perf_g52.c.o
+[1122/1169] Compiling C object src/panfrost/perf/libpanfrost_perf.a.p/meson-generated_.._mali_perf_g710.c.o
+[1123/1169] Compiling C object src/panfrost/perf/libpanfrost_perf.a.p/meson-generated_.._mali_perf_g71.c.o
+[1124/1169] Compiling C object src/panfrost/perf/libpanfrost_perf.a.p/meson-generated_.._mali_perf_g715.c.o
+[1125/1169] Compiling C object src/panfrost/vulkan/libpanvk_v14.a.p/csf_panvk_vX_cmd_draw.c.o
+[1126/1169] Compiling C object src/panfrost/perf/libpanfrost_perf.a.p/meson-generated_.._mali_perf_g720.c.o
+[1127/1169] Compiling C object src/panfrost/perf/libpanfrost_perf.a.p/meson-generated_.._mali_perf_g72.c.o
+[1128/1169] Compiling C object src/panfrost/perf/libpanfrost_perf.a.p/meson-generated_.._mali_perf_g725.c.o
+[1129/1169] Compiling C object src/panfrost/perf/libpanfrost_perf.a.p/meson-generated_.._mali_perf_g76.c.o
+[1130/1169] Compiling C object src/panfrost/perf/libpanfrost_perf.a.p/meson-generated_.._mali_perf_t720.c.o
+[1131/1169] Compiling C object src/panfrost/perf/libpanfrost_perf.a.p/meson-generated_.._mali_perf_t760.c.o
+[1132/1169] Compiling C object src/panfrost/perf/libpanfrost_perf.a.p/meson-generated_.._mali_perf_g77.c.o
+[1133/1169] Compiling C object src/panfrost/perf/libpanfrost_perf.a.p/meson-generated_.._mali_perf_g78.c.o
+[1134/1169] Linking static target src/panfrost/vulkan/libpanvk_v6.a
+[1135/1169] Linking static target src/panfrost/vulkan/libpanvk_v7.a
+[1136/1169] Linking static target src/panfrost/vulkan/libpanvk_v9.a
+[1137/1169] Linking static target src/panfrost/vulkan/libpanvk_v10.a
+[1138/1169] Linking static target src/panfrost/vulkan/libpanvk_v11.a
+[1139/1169] Compiling C object src/panfrost/perf/libpanfrost_perf.a.p/pan_perf.c.o
+[1140/1169] Linking static target src/panfrost/vulkan/libpanvk_v12.a
+[1141/1169] Linking static target src/panfrost/vulkan/libpanvk_v13.a
+[1142/1169] Linking static target src/panfrost/vulkan/libpanvk_v14.a
+[1143/1169] Compiling C object src/panfrost/perf/libpanfrost_perf.a.p/meson-generated_.._mali_perf_t830.c.o
+[1144/1169] Compiling C object src/panfrost/vulkan/libvulkan_panfrost.so.p/meson-generated_.._panvk_drirc.c.o
+[1145/1169] Compiling C object src/panfrost/perf/libpanfrost_perf.a.p/meson-generated_.._mali_perf_t880.c.o
+[1146/1169] Compiling C object src/panfrost/vulkan/libvulkan_panfrost.so.p/meson-generated_.._panvk_tracepoints.c.o
+[1147/1169] Compiling C object src/panfrost/vulkan/libvulkan_panfrost.so.p/meson-generated_.._panvk_entrypoints.c.o
+[1148/1169] Compiling C object src/panfrost/vulkan/libvulkan_panfrost.so.p/panvk_bind_queue.c.o
+[1149/1169] Compiling C object src/panfrost/vulkan/libvulkan_panfrost.so.p/panvk_async_bind.c.o
+[1150/1169] Compiling C object src/panfrost/vulkan/libvulkan_panfrost.so.p/panvk_buffer.c.o
+[1151/1169] Compiling C object src/panfrost/vulkan/libvulkan_panfrost.so.p/panvk_cmd_pool.c.o
+[1152/1169] Compiling C object src/panfrost/vulkan/libvulkan_panfrost.so.p/panvk_device_memory.c.o
+[1153/1169] Compiling C object src/panfrost/vulkan/libvulkan_panfrost.so.p/panvk_host_copy.c.o
+[1154/1169] Compiling C object src/panfrost/vulkan/libvulkan_panfrost.so.p/panvk_instance.c.o
+[1155/1169] Compiling C object src/panfrost/vulkan/libvulkan_panfrost.so.p/panvk_mempool.c.o
+[1156/1169] Compiling C object src/panfrost/vulkan/libvulkan_panfrost.so.p/panvk_nir_lower_tile_image.c.o
+[1157/1169] Compiling C object src/panfrost/vulkan/libvulkan_panfrost.so.p/panvk_nir_lower_cooperative_matrix.c.o
+[1158/1169] Compiling C object src/panfrost/vulkan/libvulkan_panfrost.so.p/panvk_image.c.o
+[1159/1169] Compiling C object src/panfrost/vulkan/libvulkan_panfrost.so.p/panvk_utrace.c.o
+[1160/1169] Compiling C object src/panfrost/vulkan/libvulkan_panfrost.so.p/panvk_priv_bo.c.o
+[1161/1169] Compiling C object src/panfrost/vulkan/libvulkan_panfrost.so.p/panvk_nir_lower_gs.c.o
+[1162/1169] Linking target subprojects/expat-2.5.0/libexpat.so
+[1163/1169] Linking static target src/panfrost/perf/libpanfrost_perf.a
+[1164/1169] Generating src/panfrost/vulkan/panfrost_icd with a custom command
+[1165/1169] Compiling C object src/panfrost/vulkan/libvulkan_panfrost.so.p/panvk_android.c.o
+[1166/1169] Generating src/panfrost/vulkan/panfrost_devenv_icd with a custom command
+[1167/1169] Compiling C object src/panfrost/vulkan/libvulkan_panfrost.so.p/panvk_physical_device.c.o
+[1168/1169] Compiling C object src/panfrost/vulkan/libvulkan_panfrost.so.p/panvk_wsi.c.o
+[1169/1169] Linking target src/panfrost/vulkan/libvulkan_panfrost.so

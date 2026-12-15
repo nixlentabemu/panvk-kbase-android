@@ -1,0 +1,5 @@
+/home/runner/work/panvk-kbase-android/panvk-kbase-android/patches/jm-v9/002-panvk-v9-valhall-jm-backend.patch:1665: trailing whitespace.
+   
+warning: 1 line adds whitespace errors.
+BASE-OK applied=228 csf-v11<=233 head=c52ac9a
+OK base=228 jm-v7-wip=170 head=b0fad22

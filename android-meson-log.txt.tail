@@ -1,0 +1,400 @@
+
+
+Program bison found: YES 3.8.2 3.8.2 (/usr/bin/bison)
+Program flex found: YES (/usr/bin/flex)
+Program ln found: YES (/usr/bin/ln)
+Dependency libunwind for host machine skipped: feature libunwind disabled
+Determining dependency 'xcb' with pkg-config executable '/usr/bin/pkg-config'
+env[PKG_CONFIG_PATH]: /home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps/lib/pkgconfig
+env[PKG_CONFIG_LIBDIR]: /home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps/lib/pkgconfig:/home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps-x11/lib/pkgconfig
+env[PKG_CONFIG]: /usr/bin/pkg-config
+-----------
+Called: `/usr/bin/pkg-config --modversion xcb` -> 0
+stdout:
+1.15
+-----------
+env[PKG_CONFIG_PATH]: /home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps/lib/pkgconfig
+env[PKG_CONFIG_LIBDIR]: /home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps/lib/pkgconfig:/home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps-x11/lib/pkgconfig
+env[PKG_CONFIG]: /usr/bin/pkg-config
+-----------
+Called: `/usr/bin/pkg-config --cflags xcb` -> 0
+stdout:
+-I/home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps-x11/include
+-----------
+env[PKG_CONFIG_PATH]: /home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps/lib/pkgconfig
+env[PKG_CONFIG_ALLOW_SYSTEM_LIBS]: 1
+env[PKG_CONFIG_LIBDIR]: /home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps/lib/pkgconfig:/home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps-x11/lib/pkgconfig
+env[PKG_CONFIG]: /usr/bin/pkg-config
+-----------
+Called: `/usr/bin/pkg-config --libs xcb` -> 0
+env[PKG_CONFIG_PATH]: /home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps/lib/pkgconfig
+env[PKG_CONFIG_LIBDIR]: /home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps/lib/pkgconfig:/home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps-x11/lib/pkgconfig
+env[PKG_CONFIG]: /usr/bin/pkg-config
+-----------
+Called: `/usr/bin/pkg-config --libs xcb` -> 0
+Run-time dependency xcb found: YES 1.15
+Determining dependency 'xcb-randr' with pkg-config executable '/usr/bin/pkg-config'
+env[PKG_CONFIG_PATH]: /home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps/lib/pkgconfig
+env[PKG_CONFIG_LIBDIR]: /home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps/lib/pkgconfig:/home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps-x11/lib/pkgconfig
+env[PKG_CONFIG]: /usr/bin/pkg-config
+-----------
+Called: `/usr/bin/pkg-config --modversion xcb-randr` -> 0
+stdout:
+1.15
+-----------
+env[PKG_CONFIG_PATH]: /home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps/lib/pkgconfig
+env[PKG_CONFIG_LIBDIR]: /home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps/lib/pkgconfig:/home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps-x11/lib/pkgconfig
+env[PKG_CONFIG]: /usr/bin/pkg-config
+-----------
+Called: `/usr/bin/pkg-config --cflags xcb-randr` -> 0
+stdout:
+-I/home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps-x11/include
+-----------
+env[PKG_CONFIG_PATH]: /home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps/lib/pkgconfig
+env[PKG_CONFIG_ALLOW_SYSTEM_LIBS]: 1
+env[PKG_CONFIG_LIBDIR]: /home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps/lib/pkgconfig:/home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps-x11/lib/pkgconfig
+env[PKG_CONFIG]: /usr/bin/pkg-config
+-----------
+Called: `/usr/bin/pkg-config --libs xcb-randr` -> 0
+env[PKG_CONFIG_PATH]: /home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps/lib/pkgconfig
+env[PKG_CONFIG_LIBDIR]: /home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps/lib/pkgconfig:/home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps-x11/lib/pkgconfig
+env[PKG_CONFIG]: /usr/bin/pkg-config
+-----------
+Called: `/usr/bin/pkg-config --libs xcb-randr` -> 0
+Run-time dependency xcb-randr found: YES 1.15
+Dependency xcb for host machine found: YES 1.15 (cached)
+Determining dependency 'xcb-keysyms' with pkg-config executable '/usr/bin/pkg-config'
+env[PKG_CONFIG_PATH]: /home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps/lib/pkgconfig
+env[PKG_CONFIG_LIBDIR]: /home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps/lib/pkgconfig:/home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps-x11/lib/pkgconfig
+env[PKG_CONFIG]: /usr/bin/pkg-config
+-----------
+Called: `/usr/bin/pkg-config --modversion xcb-keysyms` -> 1
+stderr:
+Package xcb-keysyms was not found in the pkg-config search path.
+Perhaps you should add the directory containing `xcb-keysyms.pc'
+to the PKG_CONFIG_PATH environment variable
+Package 'xcb-keysyms', required by 'virtual:world', not found
+-----------
+CMake binary for host machine is cached as not found
+CMake binary for machine host machine not found. Giving up.
+Run-time dependency xcb-keysyms found: NO  (tried pkg-config and cmake)
+Determining dependency 'x11-xcb' with pkg-config executable '/usr/bin/pkg-config'
+env[PKG_CONFIG_PATH]: /home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps/lib/pkgconfig
+env[PKG_CONFIG_LIBDIR]: /home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps/lib/pkgconfig:/home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps-x11/lib/pkgconfig
+env[PKG_CONFIG]: /usr/bin/pkg-config
+-----------
+Called: `/usr/bin/pkg-config --modversion x11-xcb` -> 0
+stdout:
+1.8.7
+-----------
+env[PKG_CONFIG_PATH]: /home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps/lib/pkgconfig
+env[PKG_CONFIG_LIBDIR]: /home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps/lib/pkgconfig:/home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps-x11/lib/pkgconfig
+env[PKG_CONFIG]: /usr/bin/pkg-config
+-----------
+Called: `/usr/bin/pkg-config --cflags x11-xcb` -> 0
+stdout:
+-I/home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps-x11/include
+-----------
+env[PKG_CONFIG_PATH]: /home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps/lib/pkgconfig
+env[PKG_CONFIG_ALLOW_SYSTEM_LIBS]: 1
+env[PKG_CONFIG_LIBDIR]: /home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps/lib/pkgconfig:/home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps-x11/lib/pkgconfig
+env[PKG_CONFIG]: /usr/bin/pkg-config
+-----------
+Called: `/usr/bin/pkg-config --libs x11-xcb` -> 0
+env[PKG_CONFIG_PATH]: /home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps/lib/pkgconfig
+env[PKG_CONFIG_LIBDIR]: /home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps/lib/pkgconfig:/home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps-x11/lib/pkgconfig
+env[PKG_CONFIG]: /usr/bin/pkg-config
+-----------
+Called: `/usr/bin/pkg-config --libs x11-xcb` -> 0
+Run-time dependency x11-xcb found: YES 1.8.7
+Determining dependency 'xcb-dri3' with pkg-config executable '/usr/bin/pkg-config'
+env[PKG_CONFIG_PATH]: /home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps/lib/pkgconfig
+env[PKG_CONFIG_LIBDIR]: /home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps/lib/pkgconfig:/home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps-x11/lib/pkgconfig
+env[PKG_CONFIG]: /usr/bin/pkg-config
+-----------
+Called: `/usr/bin/pkg-config --modversion xcb-dri3` -> 0
+stdout:
+1.15
+-----------
+env[PKG_CONFIG_PATH]: /home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps/lib/pkgconfig
+env[PKG_CONFIG_LIBDIR]: /home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps/lib/pkgconfig:/home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps-x11/lib/pkgconfig
+env[PKG_CONFIG]: /usr/bin/pkg-config
+-----------
+Called: `/usr/bin/pkg-config --cflags xcb-dri3` -> 0
+stdout:
+-I/home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps-x11/include
+-----------
+env[PKG_CONFIG_PATH]: /home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps/lib/pkgconfig
+env[PKG_CONFIG_ALLOW_SYSTEM_LIBS]: 1
+env[PKG_CONFIG_LIBDIR]: /home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps/lib/pkgconfig:/home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps-x11/lib/pkgconfig
+env[PKG_CONFIG]: /usr/bin/pkg-config
+-----------
+Called: `/usr/bin/pkg-config --libs xcb-dri3` -> 0
+env[PKG_CONFIG_PATH]: /home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps/lib/pkgconfig
+env[PKG_CONFIG_LIBDIR]: /home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps/lib/pkgconfig:/home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps-x11/lib/pkgconfig
+env[PKG_CONFIG]: /usr/bin/pkg-config
+-----------
+Called: `/usr/bin/pkg-config --libs xcb-dri3` -> 0
+Run-time dependency xcb-dri3 found: YES 1.15
+Determining dependency 'xcb-present' with pkg-config executable '/usr/bin/pkg-config'
+env[PKG_CONFIG_PATH]: /home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps/lib/pkgconfig
+env[PKG_CONFIG_LIBDIR]: /home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps/lib/pkgconfig:/home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps-x11/lib/pkgconfig
+env[PKG_CONFIG]: /usr/bin/pkg-config
+-----------
+Called: `/usr/bin/pkg-config --modversion xcb-present` -> 0
+stdout:
+1.15
+-----------
+env[PKG_CONFIG_PATH]: /home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps/lib/pkgconfig
+env[PKG_CONFIG_LIBDIR]: /home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps/lib/pkgconfig:/home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps-x11/lib/pkgconfig
+env[PKG_CONFIG]: /usr/bin/pkg-config
+-----------
+Called: `/usr/bin/pkg-config --cflags xcb-present` -> 0
+stdout:
+-I/home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps-x11/include
+-----------
+env[PKG_CONFIG_PATH]: /home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps/lib/pkgconfig
+env[PKG_CONFIG_ALLOW_SYSTEM_LIBS]: 1
+env[PKG_CONFIG_LIBDIR]: /home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps/lib/pkgconfig:/home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps-x11/lib/pkgconfig
+env[PKG_CONFIG]: /usr/bin/pkg-config
+-----------
+Called: `/usr/bin/pkg-config --libs xcb-present` -> 0
+env[PKG_CONFIG_PATH]: /home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps/lib/pkgconfig
+env[PKG_CONFIG_LIBDIR]: /home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps/lib/pkgconfig:/home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps-x11/lib/pkgconfig
+env[PKG_CONFIG]: /usr/bin/pkg-config
+-----------
+Called: `/usr/bin/pkg-config --libs xcb-present` -> 0
+Run-time dependency xcb-present found: YES 1.15
+Determining dependency 'xcb-shm' with pkg-config executable '/usr/bin/pkg-config'
+env[PKG_CONFIG_PATH]: /home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps/lib/pkgconfig
+env[PKG_CONFIG_LIBDIR]: /home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps/lib/pkgconfig:/home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps-x11/lib/pkgconfig
+env[PKG_CONFIG]: /usr/bin/pkg-config
+-----------
+Called: `/usr/bin/pkg-config --modversion xcb-shm` -> 0
+stdout:
+1.15
+-----------
+env[PKG_CONFIG_PATH]: /home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps/lib/pkgconfig
+env[PKG_CONFIG_LIBDIR]: /home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps/lib/pkgconfig:/home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps-x11/lib/pkgconfig
+env[PKG_CONFIG]: /usr/bin/pkg-config
+-----------
+Called: `/usr/bin/pkg-config --cflags xcb-shm` -> 0
+stdout:
+-I/home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps-x11/include
+-----------
+env[PKG_CONFIG_PATH]: /home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps/lib/pkgconfig
+env[PKG_CONFIG_ALLOW_SYSTEM_LIBS]: 1
+env[PKG_CONFIG_LIBDIR]: /home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps/lib/pkgconfig:/home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps-x11/lib/pkgconfig
+env[PKG_CONFIG]: /usr/bin/pkg-config
+-----------
+Called: `/usr/bin/pkg-config --libs xcb-shm` -> 0
+env[PKG_CONFIG_PATH]: /home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps/lib/pkgconfig
+env[PKG_CONFIG_LIBDIR]: /home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps/lib/pkgconfig:/home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps-x11/lib/pkgconfig
+env[PKG_CONFIG]: /usr/bin/pkg-config
+-----------
+Called: `/usr/bin/pkg-config --libs xcb-shm` -> 0
+Run-time dependency xcb-shm found: YES 1.15
+Determining dependency 'xcb-sync' with pkg-config executable '/usr/bin/pkg-config'
+env[PKG_CONFIG_PATH]: /home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps/lib/pkgconfig
+env[PKG_CONFIG_LIBDIR]: /home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps/lib/pkgconfig:/home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps-x11/lib/pkgconfig
+env[PKG_CONFIG]: /usr/bin/pkg-config
+-----------
+Called: `/usr/bin/pkg-config --modversion xcb-sync` -> 0
+stdout:
+1.15
+-----------
+env[PKG_CONFIG_PATH]: /home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps/lib/pkgconfig
+env[PKG_CONFIG_LIBDIR]: /home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps/lib/pkgconfig:/home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps-x11/lib/pkgconfig
+env[PKG_CONFIG]: /usr/bin/pkg-config
+-----------
+Called: `/usr/bin/pkg-config --cflags xcb-sync` -> 0
+stdout:
+-I/home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps-x11/include
+-----------
+env[PKG_CONFIG_PATH]: /home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps/lib/pkgconfig
+env[PKG_CONFIG_ALLOW_SYSTEM_LIBS]: 1
+env[PKG_CONFIG_LIBDIR]: /home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps/lib/pkgconfig:/home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps-x11/lib/pkgconfig
+env[PKG_CONFIG]: /usr/bin/pkg-config
+-----------
+Called: `/usr/bin/pkg-config --libs xcb-sync` -> 0
+env[PKG_CONFIG_PATH]: /home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps/lib/pkgconfig
+env[PKG_CONFIG_LIBDIR]: /home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps/lib/pkgconfig:/home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps-x11/lib/pkgconfig
+env[PKG_CONFIG]: /usr/bin/pkg-config
+-----------
+Called: `/usr/bin/pkg-config --libs xcb-sync` -> 0
+Run-time dependency xcb-sync found: YES 1.15
+Determining dependency 'xshmfence' with pkg-config executable '/usr/bin/pkg-config'
+env[PKG_CONFIG_PATH]: /home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps/lib/pkgconfig
+env[PKG_CONFIG_LIBDIR]: /home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps/lib/pkgconfig:/home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps-x11/lib/pkgconfig
+env[PKG_CONFIG]: /usr/bin/pkg-config
+-----------
+Called: `/usr/bin/pkg-config --modversion xshmfence` -> 0
+stdout:
+1.3
+-----------
+env[PKG_CONFIG_PATH]: /home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps/lib/pkgconfig
+env[PKG_CONFIG_LIBDIR]: /home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps/lib/pkgconfig:/home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps-x11/lib/pkgconfig
+env[PKG_CONFIG]: /usr/bin/pkg-config
+-----------
+Called: `/usr/bin/pkg-config --cflags xshmfence` -> 0
+stdout:
+-I/home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps-x11/include
+-----------
+env[PKG_CONFIG_PATH]: /home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps/lib/pkgconfig
+env[PKG_CONFIG_ALLOW_SYSTEM_LIBS]: 1
+env[PKG_CONFIG_LIBDIR]: /home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps/lib/pkgconfig:/home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps-x11/lib/pkgconfig
+env[PKG_CONFIG]: /usr/bin/pkg-config
+-----------
+Called: `/usr/bin/pkg-config --libs xshmfence` -> 0
+env[PKG_CONFIG_PATH]: /home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps/lib/pkgconfig
+env[PKG_CONFIG_LIBDIR]: /home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps/lib/pkgconfig:/home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps-x11/lib/pkgconfig
+env[PKG_CONFIG]: /usr/bin/pkg-config
+-----------
+Called: `/usr/bin/pkg-config --libs xshmfence` -> 0
+Run-time dependency xshmfence found: YES 1.3
+Determining dependency 'xcb-xfixes' with pkg-config executable '/usr/bin/pkg-config'
+env[PKG_CONFIG_PATH]: /home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps/lib/pkgconfig
+env[PKG_CONFIG_LIBDIR]: /home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps/lib/pkgconfig:/home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps-x11/lib/pkgconfig
+env[PKG_CONFIG]: /usr/bin/pkg-config
+-----------
+Called: `/usr/bin/pkg-config --modversion xcb-xfixes` -> 0
+stdout:
+1.15
+-----------
+env[PKG_CONFIG_PATH]: /home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps/lib/pkgconfig
+env[PKG_CONFIG_LIBDIR]: /home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps/lib/pkgconfig:/home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps-x11/lib/pkgconfig
+env[PKG_CONFIG]: /usr/bin/pkg-config
+-----------
+Called: `/usr/bin/pkg-config --cflags xcb-xfixes` -> 0
+stdout:
+-I/home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps-x11/include
+-----------
+env[PKG_CONFIG_PATH]: /home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps/lib/pkgconfig
+env[PKG_CONFIG_ALLOW_SYSTEM_LIBS]: 1
+env[PKG_CONFIG_LIBDIR]: /home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps/lib/pkgconfig:/home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps-x11/lib/pkgconfig
+env[PKG_CONFIG]: /usr/bin/pkg-config
+-----------
+Called: `/usr/bin/pkg-config --libs xcb-xfixes` -> 0
+env[PKG_CONFIG_PATH]: /home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps/lib/pkgconfig
+env[PKG_CONFIG_LIBDIR]: /home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps/lib/pkgconfig:/home/runner/work/panvk-kbase-android/panvk-kbase-android/work/android-deps-x11/lib/pkgconfig
+env[PKG_CONFIG]: /usr/bin/pkg-config
+-----------
+Called: `/usr/bin/pkg-config --libs xcb-xfixes` -> 0
+Run-time dependency xcb-xfixes found: YES 1.15
+Dependency xcb-dri3 for host machine found: YES 1.15 (cached)
+Dependency xcb-present for host machine found: YES 1.15 (cached)
+Dependency xcb-shm for host machine found: YES 1.15 (cached)
+Dependency xshmfence for host machine found: YES 1.3 (cached)
+Dependency xcb-randr for host machine found: YES 1.15 (cached)
+Running compile:
+Working directory:  /home/runner/work/panvk-kbase-android/panvk-kbase-android/build/android-bionic/meson-private/tmpukimu6xi
+Code:
+int main(void) { return 0; }
+
+-----------
+Command line: `aarch64-linux-android29-clang /home/runner/work/panvk-kbase-android/panvk-kbase-android/build/android-bionic/meson-private/tmpukimu6xi/testfile.c -o /home/runner/work/panvk-kbase-android/panvk-kbase-android/build/android-bionic/meson-private/tmpukimu6xi/output.exe -D_FILE_OFFSET_BITS=64 -O0 -U_FORTIFY_SOURCE -Werror=implicit-function-declaration -lsensors -Wl,--allow-shlib-undefined` -> 1
+stderr:
+ld.lld: error: unable to find library -lsensors
+clang: error: linker command failed with exit code 1 (use -v to see invocation)
+-----------
+Library sensors found: NO
+Program nm found: YES (/usr/bin/nm)
+Program symbols-check.py found: YES (/usr/bin/python3 /home/runner/work/panvk-kbase-android/panvk-kbase-android/work/mesa/bin/symbols-check.py)
+Program install_megadrivers.py found: YES (/usr/bin/python3 /home/runner/work/panvk-kbase-android/panvk-kbase-android/work/mesa/bin/install_megadrivers.py)
+Running compile:
+Working directory:  /home/runner/work/panvk-kbase-android/panvk-kbase-android/build/android-bionic/meson-private/tmp7f_q_3d1
+Code:
+extern int i;
+int i;
+
+-----------
+Command line: `aarch64-linux-android29-clang /home/runner/work/panvk-kbase-android/panvk-kbase-android/build/android-bionic/meson-private/tmp7f_q_3d1/testfile.c -o /home/runner/work/panvk-kbase-android/panvk-kbase-android/build/android-bionic/meson-private/tmp7f_q_3d1/output.obj -c -D_FILE_OFFSET_BITS=64 -O0 -U_FORTIFY_SOURCE -Werror=implicit-function-declaration -Werror=unknown-warning-option -Werror=unused-command-line-argument -Werror=ignored-optimization-argument -Werror -Wno-error` -> 0
+Compiler for C supports arguments -Wno-error: YES 
+Program decode.py found: YES (/home/runner/work/panvk-kbase-android/panvk-kbase-android/work/mesa/src/compiler/isaspec/decode.py)
+Program encode.py found: YES (/home/runner/work/panvk-kbase-android/panvk-kbase-android/work/mesa/src/compiler/isaspec/encode.py)
+Program panfrost_compile found: YES (/home/runner/work/panvk-kbase-android/panvk-kbase-android/build/host-tools/bin/panfrost_compile)
+Program sphinx-build skipped: feature html-docs disabled
+Build targets in project: 194
+
+mesa 26.3.0-devel
+
+  Directories
+    prefix           : /usr/local
+    libdir           : lib
+    includedir       : include
+
+  Common C and C++ arguments
+    c_cpp_args       : -fno-emulated-tls
+
+  OpenGL
+    OpenGL           : NO
+    ES1              : NO
+    ES2              : NO
+    GLVND            : NO
+
+  DRI
+    Platform         : drm
+    Driver dir       : /usr/local/lib/dri
+
+  GLX
+    Enabled          : NO
+    Provider         : None
+
+  EGL
+    Enabled          : NO
+
+  GBM
+    Enabled          : NO
+
+  Vulkan
+    Drivers          : panfrost
+    Platforms        : android x11 xcb
+    ICD dir          : share/vulkan/icd.d
+    Intel Ray tracing: NO
+
+  Video
+    Codecs           : all_free av1dec av1enc vp9dec mpeg12dec jpegdec
+    APIs             : vulkan
+    Encoding         : YES
+
+  LLVM
+    Required         : auto
+
+  Gallium
+    Enabled          : NO
+
+  Perfetto
+    Enabled          : NO
+
+  Teflon (TensorFlow Lite delegate)
+    Enabled          : NO
+
+  Subprojects (for host machine)
+    expat            : YES
+    llvm             : NO
+                       Neither a subproject directory nor a llvm.wrap file was found.
+
+  User defined options
+    Cross files      : /home/runner/work/panvk-kbase-android/panvk-kbase-android/build/android-bionic.cross.ini
+    android-strict   : false
+    android-stub     : true
+    buildtype        : release
+    cpp_link_args    : -static-libstdc++
+    egl              : disabled
+    gallium-drivers  : 
+    gbm              : disabled
+    gles1            : disabled
+    gles2            : disabled
+    glx              : disabled
+    libunwind        : disabled
+    mesa-clc         : system
+    opengl           : false
+    panfrost-kmds    : kbase
+    platforms        : android,x11
+    precomp-compiler : system
+    vulkan-drivers   : panfrost
+    xlib-lease       : disabled
+    zstd             : disabled
+
+Found ninja-1.13.2 at /usr/local/bin/ninja
+!meson_ci!/ci_include "/home/runner/work/panvk-kbase-android/panvk-kbase-android/build/android-bionic/build.ninja"
