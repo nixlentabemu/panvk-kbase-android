@@ -235,7 +235,9 @@ jobs:
           set -euo pipefail
           git config --global user.name  "panvk-ci"
           git config --global user.email "panvk-ci@users.noreply.github.com"
-          ./scripts/prepare-rc5-tree.sh --mesa work/mesa 2>&1 | tee "$CI_LOGS/prepare-tree.log"
+          chmod +x scripts/*.sh   # prepare-rc5-tree.sh is committed as 100644 in this repo
+          sh scripts/prepare-rc5-tree.sh --mesa work/mesa 2>&1 | tee "$CI_LOGS/prepare-tree.log"
+          [ "${PIPESTATUS[0]}" = 0 ] || { echo "::error::prepare-rc5-tree.sh failed (see log above)"; exit 1; }
           LINE="$(grep -E '^OK base=' "$CI_LOGS/prepare-tree.log" | tail -1)"
           [ -n "$LINE" ] || { echo "::error::prepare-rc5-tree.sh did not report success"; exit 1; }
           WIP="$(sed -E 's/.*jm-v7-wip=([0-9]+).*/\1/' <<<"$LINE")"
